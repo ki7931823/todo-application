@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+</head>
+<body>
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p>Organize your day, one task at a time.</p>
+  </header>
+
+  <main class="container">
+    <section class="add-task">
+      <h2>Add a New Task</h2>
+      <form class="task-form">
+        <div class="field">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" placeholder="e.g. Complete MERN exercise">
+        </div>
+        <div class="field">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="add-btn">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filters">
+      <button type="button" class="filter-btn active">All</button>
+      <button type="button" class="filter-btn">Active</button>
+      <button type="button" class="filter-btn">Completed</button>
+    </section>
+
+    <section class="task-list-section">
+      <h2>Task List</h2>
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Complete MERN Hands-on Exercise 1</span>
+          <span class="priority high">High</span>
+          <span class="due-date">02 Jan 2027</span>
+          <span class="actions">
+            <button type="button" class="edit-btn">Edit</button>
+            <button type="button" class="delete-btn">Delete</button>
+          </span>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Watch Virtual Assistant lecture</span>
+          <span class="priority medium">Medium</span>
+          <span class="due-date">31 Dec 2026</span>
+          <span class="actions">
+            <button type="button" class="edit-btn">Edit</button>
+            <button type="button" class="delete-btn">Delete</button>
+          </span>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" class="task-check" checked>
+          <span class="task-title">Install VS Code extensions</span>
+          <span class="priority low">Low</span>
+          <span class="due-date">29 Dec 2026</span>
+          <span class="actions">
+            <button type="button" class="edit-btn">Edit</button>
+            <button type="button" class="delete-btn">Delete</button>
+          </span>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Practice HTML and CSS basics</span>
+          <span class="priority medium">Medium</span>
+          <span class="due-date">01 Jan 2027</span>
+          <span class="actions">
+            <button type="button" class="edit-btn">Edit</button>
+            <button type="button" class="delete-btn">Delete</button>
+          </span>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" class="task-check" checked>
+          <span class="task-title">Create GitHub account</span>
+          <span class="priority high">High</span>
+          <span class="due-date">28 Dec 2026</span>
+          <span class="actions">
+            <button type="button" class="edit-btn">Edit</button>
+            <button type="button" class="delete-btn">Delete</button>
+          </span>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Read DigiSkills exercise instructions</span>
+          <span class="priority low">Low</span>
+          <span class="due-date">30 Dec 2026</span>
+          <span class="actions">
+            <button type="button" class="edit-btn">Edit</button>
+            <button type="button" class="delete-btn">Delete</button>
+          </span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>My Daily Tasks &mdash; DigiSkills 3.0 Batch-05, Full Stack Development with MERN</p>
+  </footer>
+</body>
+</html>
